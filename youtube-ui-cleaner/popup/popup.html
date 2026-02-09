@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>YouTube UI Cleaner</h1>
+    <div class="toggle-container">
+      <label class="switch">
+        <input type="checkbox" id="enabled-toggle">
+        <span class="slider"></span>
+      </label>
+      <span id="status-text">Enabled</span>
+    </div>
+  </div>
+
+  <div class="stats-section">
+    <div class="stats-header">
+      <h2>Hidden Elements</h2>
+      <button id="reset-btn" class="reset-btn">Reset All</button>
+    </div>
+    <div id="stats-list" class="stats-list">
+      <!-- Stats will be populated by JavaScript -->
+    </div>
+    <div id="total-stats" class="total-stats">
+      Total hidden: <span id="total-count">0</span>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "youtube-ui-cleaner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "content.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pngjs": "^7.0.0",
+    "yazl": "^3.3.1"
+  }
+}
