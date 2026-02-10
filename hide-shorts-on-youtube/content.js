@@ -1,5 +1,5 @@
 /**
- * YouTube UI Cleaner - Content Script
+ * Hide Shorts on YouTube - Content Script
  * Automatically hides YouTube Shorts content
  */
 
@@ -53,7 +53,7 @@
 
   // Create style element
   function injectStyles() {
-    const styleId = 'youtube-ui-cleaner-styles';
+    const styleId = 'hide-shorts-on-youtube-styles';
     
     // Check if already injected
     if (document.getElementById(styleId)) {
@@ -83,7 +83,7 @@
 
   // Remove style element
   function removeStyles() {
-    const style = document.getElementById('youtube-ui-cleaner-styles');
+    const style = document.getElementById('hide-shorts-on-youtube-styles');
     if (style) {
       style.remove();
     }
@@ -147,7 +147,7 @@
       }
 
       // Re-inject styles if they were removed
-      if (isEnabled && !document.getElementById('youtube-ui-cleaner-styles')) {
+      if (isEnabled && !document.getElementById('hide-shorts-on-youtube-styles')) {
         injectStyles();
       }
     });

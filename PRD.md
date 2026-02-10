@@ -1,6 +1,6 @@
 # Product Requirements Document (PRD)
 
-## YouTube UI Cleaner - Firefox Extension
+## Hide Shorts on YouTube - Firefox Extension
 
 ### Overview
 A minimal Firefox extension that automatically hides YouTube Shorts content and other specified UI elements without any user configuration or interface.
@@ -108,7 +108,7 @@ document.head.appendChild(style);
 
 ### Appendix: File Structure
 ```
-youtube-ui-cleaner/
+hide-shorts-on-youtube/
 ├── manifest.json
 ├── background.js
 ├── content.js

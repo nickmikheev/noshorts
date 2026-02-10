@@ -1,4 +1,4 @@
-# YouTube UI Cleaner
+# Hide Shorts on YouTube
 
 A minimal Firefox extension that automatically hides YouTube Shorts content without any configuration required.
 
@@ -26,7 +26,7 @@ A minimal Firefox extension that automatically hides YouTube Shorts content with
 1. Download or clone this repository
 2. Open Firefox and navigate to `about:debugging`
 3. Click "This Firefox" → "Load Temporary Add-on"
-4. Select the `manifest.json` file from the `youtube-ui-cleaner` folder
+4. Select the `manifest.json` file from the `hide-shorts-on-youtube` folder
 
 ### From Firefox Add-ons (Coming Soon)
 
@@ -70,7 +70,7 @@ This extension does not collect, store, or transmit any user data. See [PRIVACY.
 ### Project Structure
 
 ```
-youtube-ui-cleaner/
+hide-shorts-on-youtube/
 ├── manifest.json      # Extension manifest
 ├── background.js      # Service worker for state management
 ├── content.js         # Content script with hiding logic
@@ -92,7 +92,7 @@ youtube-ui-cleaner/
 node create-zip.js
 ```
 
-This creates `youtube-ui-cleaner-1.0.0.zip` ready for submission to Firefox Add-ons.
+This creates `hide-shorts-on-youtube-1.0.0.zip` ready for submission to Firefox Add-ons.
 
 ## License
 

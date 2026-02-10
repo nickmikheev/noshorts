@@ -1,12 +1,12 @@
 # Privacy Policy
 
-## YouTube UI Cleaner - Privacy Policy
+## Hide Shorts on YouTube - Privacy Policy
 
 **Last Updated:** February 8, 2026
 
 ### Data Collection
 
-YouTube UI Cleaner **does not collect any user data**.
+Hide Shorts on YouTube **does not collect any user data**.
 
 This extension:
 - Does not collect personal information
